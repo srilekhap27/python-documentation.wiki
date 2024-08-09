@@ -136,3 +136,102 @@ else:
 ```
 p is greater than 5.
 ```
+
+# Python Variables
+
+Variables are containers that store data, allowing programmers to manipulate and reference this data throughout their code. In Python, you don't need to declare a variable's type explicitly; simply assign a value to a variable, and Python will determine its type.
+
+## Examples
+
+```python
+name = "Abhishek"   # Type: str
+age = 20            # Type: int
+passed = True       # Type: bool
+```
+
+## Variable Naming Conventions
+
+To maintain code readability and consistency, follow these conventions when naming variables:
+
+- **Allowed Characters:** Variable names can only contain letters (A-Z, a-z), numbers (0-9), and underscores (_).
+- **Starting Character:** Variable names must start with a letter or an underscore.
+- **Case Sensitivity:** Variable names are case-sensitive.
+- **Invalid Characters:** Variable names cannot start with a number or contain special characters like `$`.
+
+**Examples:**
+
+```python
+Color = "yellow"    # Valid
+cOlor = "red"       # Valid
+_color = "blue"     # Valid
+
+5color = "green"    # Invalid
+$color = "orange"   # Invalid
+```
+
+## Multi-Word Variable Names
+
+To enhance readability for multi-word variable names, you can use different naming conventions:
+
+- **Pascal Case:** `NameOfCity = "Mumbai"`
+- **Camel Case:** `nameOfCity = "Berlin"`
+- **Snake Case:** `name_of_city = "Moscow"`
+
+## Variable Scope
+
+The scope of a variable defines the area in which it is accessible. Variables can have either a local scope or a global scope.
+
+### Local Variable
+
+A local variable is defined within a function and is accessible only within that function.
+
+**Example:**
+
+```python
+icecream = "Vanilla"    # Global variable
+
+def foods():
+    vegetable = "Potato"    # Local variable
+    fruit = "Lichi"         # Local variable
+    print(vegetable + " is a local variable value.")
+    print(icecream + " is a global variable value.")
+    print(fruit + " is a local variable value.")
+
+foods()
+```
+
+**Output:**
+
+```
+Potato is a local variable value.
+Vanilla is a global variable value.
+Lichi is a local variable value.
+```
+
+### Global Variable
+
+A global variable is defined outside any function and is accessible throughout the code.
+
+**Example:**
+
+```python
+icecream = "Vanilla"    # Global variable
+
+def foods():
+    vegetable = "Potato"    # Local variable
+    fruit = "Lichi"         # Local variable
+    print(vegetable + " is a local variable value.")
+
+foods()
+print(icecream + " is a global variable value.")
+print(fruit + " is a local variable value.")  # This will raise an error
+```
+
+**Output:**
+
+```
+Potato is a local variable value.
+Vanilla is a global variable value.
+```
+
+Note: Trying to print `fruit` outside its local scope will raise an error.
