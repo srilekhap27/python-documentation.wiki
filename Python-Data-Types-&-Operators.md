@@ -401,7 +401,7 @@ Operator precedence determines the order in which operators are evaluated in exp
 | 13               | Membership operators `in`, `not in`         |
 | 14               | Logical operators `and`, `or`, `not`        |
 
-## Python Booleans
+# Python Booleans
 
 In Python, a Boolean value can be either `True` or `False`.
 
